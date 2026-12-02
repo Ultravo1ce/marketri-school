@@ -88,7 +88,7 @@ p { margin: 0 0 1em; max-width: 66ch; }
 .hero .wrap { display: grid; grid-template-columns: 6fr 5fr; gap: clamp(32px, 6vw, 96px); align-items: center; }
 .hero h1 { margin-bottom: .4em; }
 .hero .inlay { animation: appear 1s ease-out both; }
-.hero .inlay img { aspect-ratio: 4 / 5; object-fit: cover; }
+.hero .inlay img { aspect-ratio: 1; }
 @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
 .actions { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; margin-top: 36px; }
 .btn {

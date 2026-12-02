@@ -88,7 +88,7 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Spectral:ital,wght@0,300;0,400;1,300&display=swap">
-<link rel="stylesheet" href="assets/css/style.css{'?v=copy-layout' if file == 'index.html' else ''}">
+<link rel="stylesheet" href="assets/css/style.css{'?v=hero-panel' if file == 'index.html' else ''}">
 {"".join(ld(s) for s in schema)}
 <!-- Яндекс Метрика: вставить код счётчика сюда (см. README) -->
 </head>
@@ -277,7 +277,13 @@ home = f'''
         <a class="text-link" href="kontakty.html">Как связаться</a>
       </div>
     </div>
-    <figure class="inlay"><picture><source srcset="img/hero.webp" type="image/webp"><img src="img/hero.jpg" alt="Работы в технике маркетри: панно с розой ветров, пейзаж из шпона, шкатулка с цветком и шахматная доска" width="1200" height="1500" fetchpriority="high"></picture></figure>
+    <figure class="inlay">
+      <picture>
+        <source media="(max-width: 600px) and (max-resolution: 2dppx)" srcset="img/hero-panel-640.webp" type="image/webp">
+        <source srcset="img/hero-panel-1152.webp" type="image/webp">
+        <img src="img/hero-panel.jpg" alt="Два петуха на панно в технике маркетри из деревянного шпона" width="1152" height="1152" fetchpriority="high">
+      </picture>
+    </figure>
   </div>
 </section>
 

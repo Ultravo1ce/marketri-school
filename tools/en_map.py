@@ -517,3 +517,5 @@ EN.update({
     "Татьяна Горина — мастер маркетри. Преподаёт с 2010 года и ведёт занятия в московской мастерской.": "Tatiana Gorina is a marquetry artist who has taught since 2010 and leads classes in her Moscow studio.",
     "На базовом курсе маркетри вы сделаете шахматную доску, розу ветров и работу на выбор. Опыт не нужен, все материалы есть в мастерской.": "On the beginner marquetry course, you will make a chessboard, a compass rose and a project of your choice. No experience is required, and the studio provides all materials.",
 })
+
+EN.update({'Два петуха на панно в технике маркетри из деревянного шпона': 'Two roosters in a marquetry panel made from wood veneer'})

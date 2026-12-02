@@ -45,7 +45,7 @@
     // шрифты и картинки могут догрузиться и сдвинуть вёрстку — повторяем
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { jump(y); });
     window.addEventListener('load', function () { jump(y); });
-  } else {
+  } else if (!location.hash) {
     jump(0);
   }
   window.addEventListener('pagehide', save);

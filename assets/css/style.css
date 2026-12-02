@@ -222,9 +222,12 @@ p { margin: 0 0 1em; max-width: 66ch; }
 .stages { list-style: none; margin: 44px 0 36px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 3vw, 40px); counter-reset: stage; }
 .stages li { counter-increment: stage; border-top: 1px solid var(--ink); padding-top: 20px; }
 .stages li::before { content: "Этап " counter(stage); display: block; font-size: .9rem; color: var(--muted); margin-bottom: 10px; }
+:lang(en) .stages li::before { content: "Stage " counter(stage); }
 .stages h3 { font-size: 1.75rem; font-weight: 300; margin-bottom: .4em; }
 .stages p { margin: 0 0 .6em; }
 .stages .result { color: var(--muted); font-size: .95rem; }
+.stages--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1050px) { .stages--four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 880px) { .stages { grid-template-columns: 1fr; } }
 
 .stage-num { color: var(--muted); font-size: .95rem; margin: 0 0 6px; }
@@ -461,3 +464,6 @@ img.swatch { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover
   .entry { text-align: center; border-left: 0; border-top: 3px solid #A65F3C; }
   .entry dl { grid-template-columns: 1fr; justify-content: stretch; gap: 14px; }
 }
+
+.section-copy { max-width: 70ch; }
+.section-copy p:last-child { margin-bottom: 0; }

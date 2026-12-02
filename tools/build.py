@@ -88,7 +88,7 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Spectral:ital,wght@0,300;0,400;1,300&display=swap">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css{'?v=copy-layout' if file == 'index.html' else ''}">
 {"".join(ld(s) for s in schema)}
 <!-- Яндекс Метрика: вставить код счётчика сюда (см. README) -->
 </head>
@@ -282,22 +282,22 @@ home = f'''
 </section>
 
 <section class="section" aria-labelledby="what">
-  <div class="wrap split">
+  <div class="wrap">
     <h2 id="what">Что такое маркетри?</h2>
-    <div>
+    <div class="section-copy section-copy--history">
       <p>Маркетри — техника наборной мозаики из дерева. Изображение собирают из тонких пластинок шпона ценных пород. У каждой породы свой цвет, глубина и текстура. Мастер подбирает шпон, как художник подбирает краски.</p>
       <p>Во Франции маркетри расцвело в XVII–XVIII веках, когда им украшали дворцовую мебель. В России ремесло стало развиваться в эпоху Петра I. Русские мастера перенимали европейские приёмы и добавляли в орнаменты свои мотивы.</p>
       <p>Деревянные инкрустации известны со времён Древнего Египта. К техникам наборной мозаики относятся маркетри, интарсия, инкрустация и чертозианская мозаика. Детали можно выпиливать или вырезать резаком. Помимо дерева, мастера используют перламутр, металл, кость, черепаховый панцирь и камень.</p>
       <p>Сегодня маркетри — редкое ремесло. В нём важны терпение, точность, аккуратность и умение чувствовать материал.</p>
-      <p><a href="marketri-istoriya-i-tehnika.html">Подробнее об истории и технике</a></p>
     </div>
+    <p><a href="marketri-istoriya-i-tehnika.html">Подробнее об истории и технике</a></p>
   </div>
 </section>
 
 <section class="section" aria-labelledby="woods">
   <div class="wrap">
     <h2 id="woods">Палитра мастера</h2>
-    <div class="section-copy">
+    <div class="section-copy section-copy--palette">
       <p>В маркетри мастер использует естественный цвет и текстуру дерева. Здесь показано несколько видов шпона, чтобы можно было рассмотреть рисунок и оттенки разных пород.</p>
       <p>По цвету и направлению волокон мастер подбирает шпон, который напоминает кору дерева, змеиную чешую или птичьи перья. Сочетая фрагменты разных пород, он передаёт объём. Для отдельных деталей используют шпон, обработанный натуральными красителями. Окрашенный шпон применяют в панно, мебели и интерьерах.</p>
       <p>На курсе вы познакомитесь с десятками видов шпона: от редких капов и экзотических пород до окрашенного шпона. Вы научитесь подбирать материал для своей работы и увидите, как под лаком проявляются блеск и глубина древесины.</p>
@@ -310,7 +310,7 @@ home = f'''
   <div class="wrap split split--media">
     <figure class="inlay portrait"><picture><source srcset="img/tatyana-gorina.webp" type="image/webp"><img src="img/tatyana-gorina.jpg" alt="Татьяна Горина, мастер и преподаватель маркетри" width="682" height="852" loading="lazy" decoding="async"></picture></figure>
     <div>
-      <h2 id="master">Об авторе</h2>
+      <h2 id="master">О мастере</h2>
       <p class="lead">Татьяна Горина — мастер и преподаватель маркетри.</p>
       <blockquote class="quote">
         <p>Я начала заниматься маркетри в сорок лет. Тогда я работала костюмером в камерном театре, а мой брат Виктор, краснодеревщик, показал мне, как собирать мозаику из дерева. С 2010 года я преподаю маркетри и стараюсь раскрыть творческий потенциал каждого ученика.</p>

@@ -468,5 +468,7 @@ img.swatch { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover
 /* Keep paragraphs aligned with the full width of their section. */
 .section-copy { text-align: start; text-wrap: pretty; }
 .section-copy p:last-child { margin-bottom: 0; }
-:lang(ru) .section-copy p { text-indent: 1.25em; }
+.section-copy > p { max-width: none; }
+:lang(ru) :is(.section-copy, .master-text, .prose) p:not(.lead),
+:lang(ru) #master ~ .quote p { text-indent: 1.25em; }
 .section-copy--history { margin-bottom: 1em; }

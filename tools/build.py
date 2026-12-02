@@ -88,7 +88,7 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Spectral:ital,wght@0,300;0,400;1,300&display=swap">
-<link rel="stylesheet" href="assets/css/style.css{'?v=full-width' if file == 'index.html' else ''}">
+<link rel="stylesheet" href="assets/css/style.css{'?v=paragraphs' if file in ('index.html', 'master.html') else ''}">
 {"".join(ld(s) for s in schema)}
 <!-- Яндекс Метрика: вставить код счётчика сюда (см. README) -->
 </head>

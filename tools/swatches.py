@@ -31,9 +31,6 @@ def replace_swatches(html, english=False):
         items.append(f'<li><img class="swatch" src="{prefix}img/swatches/{file}.jpg" alt="{name}" '
                      f'width="245" height="410" loading="lazy" decoding="async">'
                      f'<h3>{name}</h3><p class="latin">{latin}</p><p>{description}</p></li>')
-    chart = "https://www.evolution-pd.com/resources/natural_veneer_chart.php"
-    credit = "Veneer photographs" if english else "Фотографии шпона"
     return sub(r'<ul class="woods">.*?</ul>(?:\s*<p class="swatch-credit">.*?</p>)?',
-               lambda _: '<ul class="woods">' + "".join(items) + '</ul>'
-               f'\n<p class="swatch-credit">{credit} · <a href="{chart}">Evolution Panels &amp; Doors</a></p>',
+               lambda _: '<ul class="woods">' + "".join(items) + '</ul>',
                html, count=1, flags=16)

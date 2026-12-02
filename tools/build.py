@@ -1,6 +1,7 @@
 """Сборка страниц сайта школы маркетри: общая шапка, подвал и SEO-разметка."""
 import json
 from articles_content import ARTICLES
+from gallery import replace_gallery
 
 OUT = "/home/claude/marketri-site"
 SITE = "https://example.ru"          # заменить на настоящий домен
@@ -88,7 +89,7 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Spectral:ital,wght@0,300;0,400;1,300&display=swap">
-<link rel="stylesheet" href="assets/css/style.css{'?v=paragraphs' if file in ('index.html', 'master.html') else ''}">
+<link rel="stylesheet" href="assets/css/style.css?v=gallery-2026">
 {"".join(ld(s) for s in schema)}
 <!-- Яндекс Метрика: вставить код счётчика сюда (см. README) -->
 </head>
@@ -121,12 +122,12 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
   <button type="button">Понятно</button>
 </div>
 <button class="to-top" type="button" aria-label="Наверх" hidden><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path d="M3 10l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
-<script src="assets/js/main.js" defer></script>
+<script src="assets/js/main.js{'?v=works' if file in ('index.html', 'galereya.html') else ''}" defer></script>
 </body>
 </html>
 '''
     with open(f"{OUT}/{file}", "w", encoding="utf-8") as f:
-        f.write(html)
+        f.write(replace_gallery(html, file))
     return url
 
 

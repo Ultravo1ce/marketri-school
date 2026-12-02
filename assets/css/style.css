@@ -422,6 +422,7 @@ h1, h2 { overflow-wrap: break-word; hyphens: auto; }
 /* ---------- Палитра: настоящие образцы шпона ---------- */
 img.swatch { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; margin-bottom: 14px; background: var(--bg-2); outline: 1px solid rgba(38, 33, 28, .12); box-shadow: 0 1px 0 rgba(38,33,28,.06); }
 .woods .latin { font: italic 300 .88rem/1.35 "Spectral", Georgia, serif; color: var(--muted); margin: 0 0 .45em; }
+.swatch-credit { margin-top: 16px; font-size: .85rem; color: var(--muted); }
 .lead--wide { max-width: none; text-wrap: balance; }
 @media (min-width: 1000px) { .lead--wide { font-size: 1.05rem; } }
 
@@ -469,6 +470,6 @@ img.swatch { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover
 .section-copy { text-align: start; text-wrap: pretty; }
 .section-copy p:last-child { margin-bottom: 0; }
 .section-copy > p { max-width: none; }
-:lang(ru) :is(.section-copy, .master-text, .prose) p:not(.lead),
-:lang(ru) #master ~ .quote p { text-indent: 1.25em; }
+:is(.section-copy, .master-text, .prose) p:not(.lead),
+#master ~ .quote p { text-indent: 1.25em; }
 .section-copy--history { margin-bottom: 1em; }

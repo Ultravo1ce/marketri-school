@@ -124,6 +124,8 @@ def build():
         s = s.replace("<!-- Подтверждение прав в Яндекс Вебмастере:", "<!-- Yandex Webmaster verification:")
         s = s.replace("<!-- Яндекс Метрика: вставить код счётчика сюда (см. README) -->", "<!-- Yandex Metrica counter goes here (see README) -->")
         s = s.replace('content="КОД"', 'content="CODE"')
+        from gallery import replace_gallery
+        s = replace_gallery(s, name, english=True)
         open(SITE_DIR + "/en/" + name, "w", encoding="utf-8").write(s)
         left = [m for m in re.findall(r"[^<>\"]*[А-Яа-яЁё][^<>\"]*", s)]
         if left:

@@ -1,0 +1,55 @@
+panno
+83 74|Светлая лошадь|Light horse portrait
+62 6 86 32 34|Два петуха|Two roosters
+71 13|Гусь над озером|Goose above a lake
+75 47 53|Рыжая лошадь|Chestnut horse portrait
+9 8|Тёмная лошадь|Dark horse portrait
+12 72|Утки в полёте|Ducks in flight
+82 7|Хищная птица с птенцами|Bird of prey with chicks
+11|Белая цапля|White heron
+76|Лошадь в пейзаже|Horse in a landscape
+54|Лев|Lion
+60|Портрет собаки|Dog portrait
+77|Портрет бородатого мужчины|Portrait of a bearded man
+26|Белые птицы среди деревьев|White birds among trees
+84 28|Голубь|Dove
+27|Панно с двумя фигурами|Panel with two figures
+57|Распятие|Crucifixion
+73|Пейзаж с тающими часами|Landscape with melting clocks
+95|Горный пейзаж с оленями|Mountain landscape with deer
+52|Лебеди в орнаменте|Swans in an ornamental design
+mebel
+89 43 44 45 42|Фасады с цветочным медальоном|Furniture fronts with a floral medallion
+50|Столик с осенними листьями|Table with autumn leaves
+63 64 65|Большой стол с наборной столешницей|Large marquetry table
+69 70 67 66 68|Круглая столешница с розеткой|Round tabletop with a rosette
+30 31|Столик на станине швейной машины|Table on a sewing machine base
+88|Шкаф и круглый столик|Wardrobe and round table
+87|Тумба с орнаментом|Cabinet with an ornament
+29|Столешница со спиралью|Spiral tabletop
+38 37|Круглая столешница в мастерской|Round tabletop in the workshop
+40 41|Круглый столик с лотосами|Round table with lotuses
+20 22 21|Парные панели с венками|Paired panels with wreaths
+19 18|Панели с лучевым узором|Panels with a starburst pattern
+14|Парные панели с расходящимися лучами|Paired panels with radiating lines
+78 79|Геометрический набор|Geometric veneer pattern
+51 36|Цветочный бордюр|Floral border
+35|Узор из восьмиугольников|Octagonal pattern
+39|Овальная вставка с белыми цветами|Oval insert with white flowers
+15|Образцы орнаментов|Ornament samples
+16|Образцы бордюров|Border samples
+dekor
+25 23 24|Декоративные блюда|Decorative dishes
+33|Шкатулка с птицами|Box with birds
+55 46 85|Букет лилий|Bouquet of lilies
+80 58|Жёлтые цветы|Yellow flowers
+90 3|Хризантемы|Chrysanthemums
+91 4 93|Розы|Roses
+92 2 94|Нарциссы|Daffodils
+81 61|Розовый цветок с улиткой|Pink flower with a snail
+1|Мальвы|Hollyhocks
+10|Белые цветы на тёмном фоне|White flowers on a dark ground
+5|Натюрморт с букетом и фруктами|Still life with flowers and fruit
+59 49|Натюрморт с ананасом|Still life with pineapple
+56 48|Натюрморт с дыней|Still life with melon
+96 17|Диптих с лотосами|Lotus diptych

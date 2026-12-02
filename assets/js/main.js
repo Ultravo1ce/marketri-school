@@ -79,6 +79,8 @@
   var chips = document.querySelectorAll('.rubrics a[data-r]');
   var groups = document.querySelectorAll('[data-rubric]');
   function show(r) {
+    var aliases = {portrety: 'panno', interer: 'mebel', shkatulki: 'dekor', shahmaty: 'dekor', decor: 'dekor'};
+    r = Object.prototype.hasOwnProperty.call(aliases, r) ? aliases[r] : r;
     var any = false;
     groups.forEach(function (g) { var on = r === 'all' || g.getAttribute('data-rubric') === r; g.hidden = !on; any = any || on; });
     if (!any) { r = 'all'; groups.forEach(function (g) { g.hidden = false; }); }

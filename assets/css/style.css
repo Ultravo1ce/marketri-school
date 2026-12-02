@@ -465,24 +465,8 @@ img.swatch { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover
   .entry dl { grid-template-columns: 1fr; justify-content: stretch; gap: 14px; }
 }
 
-/* Keep the copy aligned with the section and its veneer samples. */
+/* Keep paragraphs aligned with the full width of their section. */
 .section-copy { text-align: start; text-wrap: pretty; }
 .section-copy p:last-child { margin-bottom: 0; }
 :lang(ru) .section-copy p { text-indent: 1.25em; }
 .section-copy--history { margin-bottom: 1em; }
-.section-copy--history p { break-inside: avoid; }
-
-@media (min-width: 720px) {
-  .section-copy--history {
-    column-count: 2;
-    column-gap: clamp(24px, 4vw, 56px);
-  }
-  .section-copy--history p { margin-bottom: 0; }
-  .section-copy--history p + p { margin-top: .5em; }
-  .section-copy--palette {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: clamp(14px, 2vw, 28px);
-  }
-  .section-copy--palette p { margin-bottom: 0; }
-}

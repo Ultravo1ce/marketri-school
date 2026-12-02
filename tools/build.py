@@ -88,7 +88,7 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Spectral:ital,wght@0,300;0,400;1,300&display=swap">
-<link rel="stylesheet" href="assets/css/style.css{'?v=hero-panel' if file == 'index.html' else ''}">
+<link rel="stylesheet" href="assets/css/style.css{'?v=full-width' if file == 'index.html' else ''}">
 {"".join(ld(s) for s in schema)}
 <!-- Яндекс Метрика: вставить код счётчика сюда (см. README) -->
 </head>
@@ -303,7 +303,7 @@ home = f'''
 <section class="section" aria-labelledby="woods">
   <div class="wrap">
     <h2 id="woods">Палитра мастера</h2>
-    <div class="section-copy section-copy--palette">
+    <div class="section-copy">
       <p>В маркетри мастер использует естественный цвет и текстуру дерева. Здесь показано несколько видов шпона, чтобы можно было рассмотреть рисунок и оттенки разных пород.</p>
       <p>По цвету и направлению волокон мастер подбирает шпон, который напоминает кору дерева, змеиную чешую или птичьи перья. Сочетая фрагменты разных пород, он передаёт объём. Для отдельных деталей используют шпон, обработанный натуральными красителями. Окрашенный шпон применяют в панно, мебели и интерьерах.</p>
       <p>На курсе вы познакомитесь с десятками видов шпона: от редких капов и экзотических пород до окрашенного шпона. Вы научитесь подбирать материал для своей работы и увидите, как под лаком проявляются блеск и глубина древесины.</p>

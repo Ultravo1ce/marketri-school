@@ -122,10 +122,11 @@ def replace_gallery(html, name, english=False):
     html = html[:anchor] + re.sub(rf'(id="{heading_id}">).*?(</h2>.*?<p\b[^>]*>)[^<]*(</p>)',
                                   lambda m: m[1] + heading + m[2] + lead + m[3],
                                   html[anchor:], count=1, flags=re.S)
+    html = html[:anchor] + html[anchor:].replace('class="lead"', 'class="lead student-gallery-lead"', 1)
     start = html.index('<div class="gallery', anchor)
     end = html.index("</section>", start)
     html = html[:start] + student_grid(english, home=name == "index.html") + "\n  </div>\n" + html[end:]
     if "assets/css/gallery.css" not in html:
         prefix = "../" if english else ""
-        html = html.replace("</head>", f'<link rel="stylesheet" href="{prefix}assets/css/gallery.css?v=student-heading-3">\n</head>', 1)
+        html = html.replace("</head>", f'<link rel="stylesheet" href="{prefix}assets/css/gallery.css?v=student-lead">\n</head>', 1)
     return html

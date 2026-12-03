@@ -6,8 +6,6 @@
   const title = viewer.querySelector('h2');
   const count = viewer.querySelector('.work-viewer-count');
   const controls = Object.fromEntries([...viewer.querySelectorAll('[data-action]')].map(button => [button.dataset.action, button]));
-  const studentLinks = [...document.querySelectorAll('[data-student-photo]')];
-  const studentPhotos = studentLinks.map(card => card.href);
   let photos = [];
   let index = 0;
   let scale = 1;
@@ -33,31 +31,44 @@
     index = (next + photos.length) % photos.length;
     scale = 1;
     img.removeAttribute('style');
-    img.src = photos[index];
-    img.alt = title.textContent;
+    const photo = photos[index];
+    title.textContent = photo.title;
+    img.src = photo.src;
+    img.alt = photo.title;
     stage.scrollTo(0, 0);
     count.textContent = (index + 1) + ' / ' + photos.length;
     controls.previous.disabled = controls.next.disabled = photos.length < 2;
     controls.out.disabled = controls.reset.disabled = true;
     controls.in.disabled = true;
     controls.reset.textContent = '100%';
-    if (img.complete) resize(1);
+    if (viewer.open && img.complete) resize(1);
   }
 
   img.addEventListener('load', () => resize(scale));
   window.addEventListener('resize', () => { if (viewer.open) resize(scale, true); });
-  document.querySelectorAll('[data-photos], [data-student-photo]').forEach(card => {
-    card.addEventListener('click', event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      opener = card;
-      const studentIndex = studentLinks.indexOf(card);
-      photos = studentIndex >= 0 ? studentPhotos : card.dataset.photos.split(' ');
-      title.textContent = card.dataset.album || card.querySelector('b').textContent;
-      viewer.showModal();
-      showPhoto(Math.max(0, studentIndex));
+  function connectGallery(selector, photosForCard) {
+    const galleryPhotos = [];
+    document.querySelectorAll(selector).forEach(card => {
+      const firstPhoto = galleryPhotos.length;
+      galleryPhotos.push(...photosForCard(card));
+      card.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        opener = card;
+        photos = galleryPhotos;
+        showPhoto(firstPhoto);
+        viewer.showModal();
+        if (img.complete) resize(1);
+      });
     });
+  }
+
+  connectGallery('[data-photos]', card => {
+    const workTitle = card.querySelector('b').textContent;
+    return card.dataset.photos.split(' ').map(src => ({src, title: workTitle}));
   });
+  connectGallery('[data-student-photo]', card => [{src: card.href, title: card.dataset.album}]);
+
   controls.close.addEventListener('click', () => viewer.close());
   controls.previous.addEventListener('click', () => showPhoto(index - 1));
   controls.next.addEventListener('click', () => showPhoto(index + 1));

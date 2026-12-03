@@ -72,7 +72,7 @@ def gallery_content(english=False, home=False):
         <button type="button" data-action="in" aria-label="{zoom_in}">+</button>
       </div>
     </dialog>
-    <script src="{prefix}assets/js/gallery.js?v=grid-restore" defer></script>""")
+    <script src="{prefix}assets/js/gallery.js?v=full-works" defer></script>""")
     return "\n".join(result)
 
 

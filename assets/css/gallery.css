@@ -81,19 +81,30 @@ body:has(.work-viewer[open]) { overflow: hidden; }
   cursor: default;
 }
 
-.work-viewer-bar :is([data-action="previous"], [data-action="next"]) { font-size: 0; }
+.work-viewer-bar :is([data-action="previous"], [data-action="next"]) {
+  position: relative;
+  border-color: var(--line);
+  font-size: 0;
+}
+
+.work-viewer-bar :is([data-action="previous"], [data-action="next"]):hover:enabled {
+  border-color: var(--accent);
+}
 
 .work-viewer-bar :is([data-action="previous"], [data-action="next"])::before {
   content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
   width: 9px;
   height: 9px;
   border-top: 1.5px solid currentColor;
   border-right: 1.5px solid currentColor;
-  transform: translateX(-2px) rotate(45deg);
+  transform: translate(calc(-50% - 2px), -50%) rotate(45deg);
 }
 
 .work-viewer-bar [data-action="previous"]::before {
-  transform: translateX(2px) rotate(-135deg);
+  transform: translate(calc(-50% + 2px), -50%) rotate(-135deg);
 }
 
 .work-viewer-count {

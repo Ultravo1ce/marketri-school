@@ -8,7 +8,7 @@
   object-fit: contain;
   box-sizing: border-box;
   padding: 8px;
-  background: #e8dfd3;
+  background: color-mix(in srgb, var(--maple) 70%, var(--bg));
 }
 .work-grid .work-card figcaption span { display: block; }
 .work-viewer {
@@ -21,8 +21,8 @@
   overflow: hidden;
   border: 1px solid var(--oak);
   border-radius: 12px;
-  background: var(--bg);
-  color: var(--ink);
+  background: var(--walnut);
+  color: var(--bg);
   box-shadow: 0 16px 48px rgb(38 33 28 / 30%);
 }
 
@@ -52,7 +52,7 @@ body:has(.work-viewer[open]) { overflow: hidden; }
 .work-viewer-controls {
   justify-content: center;
   flex-wrap: wrap;
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--oak);
 }
 
 .work-viewer-bar button {
@@ -65,30 +65,30 @@ body:has(.work-viewer[open]) { overflow: hidden; }
   border: 1px solid transparent;
   border-radius: 7px;
   background: transparent;
-  color: var(--accent);
+  color: inherit;
   font: inherit;
   line-height: 1;
   cursor: pointer;
 }
 
 .work-viewer-bar button:hover:enabled {
-  background: var(--bg-2);
-  border-color: var(--line);
+  background: var(--ink);
+  border-color: var(--maple);
 }
 
 .work-viewer-bar button:disabled {
-  opacity: .46;
+  opacity: .7;
   cursor: default;
 }
 
 .work-viewer-bar :is([data-action="previous"], [data-action="next"]) {
   position: relative;
-  border-color: var(--line);
+  border-color: var(--oak);
   font-size: 0;
 }
 
 .work-viewer-bar :is([data-action="previous"], [data-action="next"]):hover:enabled {
-  border-color: var(--accent);
+  border-color: var(--maple);
 }
 
 .work-viewer-bar :is([data-action="previous"], [data-action="next"])::before {
@@ -109,7 +109,7 @@ body:has(.work-viewer[open]) { overflow: hidden; }
 
 .work-viewer-count {
   min-width: 48px;
-  color: var(--muted);
+  color: var(--maple);
   font-size: .875rem;
   font-variant-numeric: tabular-nums;
   text-align: center;
@@ -134,8 +134,7 @@ body:has(.work-viewer[open]) { overflow: hidden; }
   align-self: start;
 }
 
-.work-viewer :focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
-.work-viewer-stage:focus-visible { outline-color: var(--line); }
+.work-viewer :focus-visible { outline: 2px solid var(--maple); outline-offset: -3px; }
 
 .student-gallery-lead { text-indent: 0; }
 

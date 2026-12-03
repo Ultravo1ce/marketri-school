@@ -128,7 +128,7 @@ body:has(.work-viewer[open]) { overflow: hidden; }
 
 .student-gallery-heading {
   display: grid;
-  align-items: center;
+  align-items: start;
   gap: 14px;
   margin-bottom: 36px;
 }
@@ -144,8 +144,6 @@ body:has(.work-viewer[open]) { overflow: hidden; }
 }
 
 #by-students-t > span { display: block; }
-
-.student-gallery-heading > .lead { text-indent: 1.25em; }
 
 @media (min-width: 64rem) {
   .student-gallery-heading {

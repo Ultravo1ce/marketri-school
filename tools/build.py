@@ -505,7 +505,7 @@ gal_page = f'''
 {rub_sections}
 <section class="section section--tint" id="by-students" data-rubric="students" aria-labelledby="by-students-t">
   <div class="wrap">
-    <div class="split" style="margin-bottom:36px"><h2 id="by-students-t">Работы учеников</h2><p class="lead" style="margin:0">Здесь собраны работы учеников курса маркетри.</p></div>
+    <div class="student-gallery-heading"><h2 id="by-students-t">Работы учеников</h2><p class="lead" style="margin:0">Здесь собраны работы учеников курса маркетри.</p></div>
     <div class="gallery">{"".join(sfig(f"s{i:02d}") for i in range(1, 7))}</div>
   </div>
 </section>

@@ -125,3 +125,29 @@ body:has(.work-viewer[open]) { overflow: hidden; }
 
 .work-viewer :focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
 .work-viewer-stage:focus-visible { outline-color: var(--line); }
+
+.student-gallery-heading {
+  display: grid;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.student-gallery-heading > h2,
+.student-gallery-heading > .lead {
+  margin: 0;
+}
+
+.student-gallery-heading > h2 {
+  font-size: clamp(1.65rem, 3.5vw, 3rem);
+  text-wrap: balance;
+}
+
+.student-gallery-heading > .lead { text-indent: 1.25em; }
+
+@media (min-width: 72rem) {
+  .student-gallery-heading {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+    gap: clamp(24px, 3vw, 48px);
+  }
+}

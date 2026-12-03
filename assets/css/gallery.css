@@ -22,8 +22,8 @@
   overflow: hidden;
   border: 1px solid var(--oak);
   border-radius: 12px;
-  background: var(--walnut);
-  color: var(--bg);
+  background: var(--bg);
+  color: var(--ink);
   box-shadow: 0 16px 48px rgb(38 33 28 / 30%);
 }
 
@@ -53,7 +53,7 @@ body:has(.work-viewer[open]) { overflow: hidden; }
 .work-viewer-controls {
   justify-content: center;
   flex-wrap: wrap;
-  border-top: 1px solid var(--oak);
+  border-top: 1px solid var(--line);
 }
 
 .work-viewer-bar button {
@@ -73,8 +73,8 @@ body:has(.work-viewer[open]) { overflow: hidden; }
 }
 
 .work-viewer-bar button:hover:enabled {
-  background: var(--ink);
-  border-color: var(--maple);
+  background: var(--bg-2);
+  border-color: var(--ink);
 }
 
 .work-viewer-bar button:disabled {
@@ -84,12 +84,8 @@ body:has(.work-viewer[open]) { overflow: hidden; }
 
 .work-viewer-bar :is([data-action="previous"], [data-action="next"]) {
   position: relative;
-  border-color: var(--oak);
+  border-color: var(--muted);
   font-size: 0;
-}
-
-.work-viewer-bar :is([data-action="previous"], [data-action="next"]):hover:enabled {
-  border-color: var(--maple);
 }
 
 .work-viewer-bar :is([data-action="previous"], [data-action="next"])::before {
@@ -110,7 +106,7 @@ body:has(.work-viewer[open]) { overflow: hidden; }
 
 .work-viewer-count {
   min-width: 48px;
-  color: var(--maple);
+  color: inherit;
   font-size: .875rem;
   font-variant-numeric: tabular-nums;
   text-align: center;
@@ -135,7 +131,8 @@ body:has(.work-viewer[open]) { overflow: hidden; }
   align-self: start;
 }
 
-.work-viewer :focus-visible { outline: 2px solid var(--maple); outline-offset: -3px; }
+.work-viewer :focus-visible { outline: 2px solid var(--ink); outline-offset: -3px; }
+.work-viewer-stage:focus-visible { outline-color: var(--maple); }
 
 .student-gallery-lead { text-indent: 0; }
 

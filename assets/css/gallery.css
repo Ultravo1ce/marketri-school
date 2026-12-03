@@ -8,7 +8,7 @@
   object-fit: contain;
   box-sizing: border-box;
   padding: 8px;
-  background: #e8dfd3;
+  background: var(--accent);
 }
 .work-grid .work-card figcaption span { display: block; }
 .work-viewer {
@@ -19,7 +19,7 @@
   max-height: none;
   padding: 0;
   overflow: hidden;
-  border: 1px solid var(--line);
+  border: 1px solid var(--accent);
   border-radius: 12px;
   background: var(--bg);
   color: var(--ink);

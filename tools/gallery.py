@@ -113,15 +113,19 @@ def replace_gallery(html, name, english=False):
     else:
         return html
     anchor = html.index('id="students"' if name == "index.html" else 'id="by-students"')
-    heading = "Student work and the creative process" if english else "Работы учеников и рабочий процесс"
+    first, second = (("Student work", "and the creative process") if english else
+                     ("Работы учеников", "и рабочий процесс"))
+    heading = f"{first} {second}" if name == "index.html" else f"{first} <span>{second}</span>"
     lead = ("See students at work in the studio and explore their finished marquetry pieces." if english else
             "Посмотрите, как ученики работают со шпоном в мастерской и какие работы у них получаются.")
-    html = html[:anchor] + re.sub(r'(>)[^<]*(</h2>.*?<p\b[^>]*>)[^<]*(</p>)',
-                                  lambda m: m[1]+heading+m[2]+lead+m[3], html[anchor:], count=1, flags=re.S)
+    heading_id = "students" if name == "index.html" else "by-students-t"
+    html = html[:anchor] + re.sub(rf'(id="{heading_id}">).*?(</h2>.*?<p\b[^>]*>)[^<]*(</p>)',
+                                  lambda m: m[1] + heading + m[2] + lead + m[3],
+                                  html[anchor:], count=1, flags=re.S)
     start = html.index('<div class="gallery', anchor)
     end = html.index("</section>", start)
     html = html[:start] + student_grid(english, home=name == "index.html") + "\n  </div>\n" + html[end:]
     if "assets/css/gallery.css" not in html:
         prefix = "../" if english else ""
-        html = html.replace("</head>", f'<link rel="stylesheet" href="{prefix}assets/css/gallery.css?v=student-heading">\n</head>', 1)
+        html = html.replace("</head>", f'<link rel="stylesheet" href="{prefix}assets/css/gallery.css?v=student-heading-2">\n</head>', 1)
     return html

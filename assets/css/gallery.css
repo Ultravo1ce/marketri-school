@@ -128,8 +128,8 @@ body:has(.work-viewer[open]) { overflow: hidden; }
 
 .student-gallery-heading {
   display: grid;
-  align-items: baseline;
-  gap: 12px;
+  align-items: center;
+  gap: 14px;
   margin-bottom: 36px;
 }
 
@@ -139,15 +139,17 @@ body:has(.work-viewer[open]) { overflow: hidden; }
 }
 
 .student-gallery-heading > h2 {
-  font-size: clamp(1.65rem, 3.5vw, 3rem);
-  text-wrap: balance;
+  font-size: clamp(1.55rem, 3.4vw, 2.85rem);
+  line-height: 1.14;
 }
+
+#by-students-t > span { display: block; }
 
 .student-gallery-heading > .lead { text-indent: 1.25em; }
 
-@media (min-width: 72rem) {
+@media (min-width: 64rem) {
   .student-gallery-heading {
-    grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
     gap: clamp(24px, 3vw, 48px);
   }
 }

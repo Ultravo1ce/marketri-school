@@ -22,7 +22,7 @@
   overflow: hidden;
   border: 1px solid var(--oak);
   border-radius: 12px;
-  background: var(--bg);
+  background: #e8dfd3;
   color: var(--ink);
   box-shadow: 0 16px 48px rgb(38 33 28 / 30%);
 }

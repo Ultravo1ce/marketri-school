@@ -10,6 +10,7 @@
   padding: 8px;
   background: color-mix(in srgb, var(--maple) 70%, var(--bg));
 }
+.student-grid .work-card img { background: var(--bg-2); }
 .work-grid .work-card figcaption span { display: block; }
 .work-viewer {
   box-sizing: border-box;

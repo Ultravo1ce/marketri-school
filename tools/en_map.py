@@ -575,3 +575,12 @@ EN.update({
     'Палитра': 'Palette',
     'Подробнее о породах шпона': 'More about veneer species',
 })
+
+EN.update({
+    '1-й этап. Учимся работать с фанерным ножом и делаем шахматную доску.': 'Stage 1. We learn to use a veneer knife and make a chessboard.',
+    '2-й этап. Ставим руку: учимся правильно держать резак и резать им, делаем розу ветров.': 'Stage 2. We train our hands to hold the knife correctly and cut with it, then make a compass rose.',
+    '3-й этап. Выбираем рисунок средней сложности и учимся разбивать его на фрагменты и подбирать шпон. А также знакомимся с древним способом создавать объём раскалённым песком.': 'Stage 3. We choose a design of medium difficulty and learn to divide it into pieces and select veneer. We also discover the ancient method of creating depth with hot sand.',
+    '4-й этап. Работаем над ошибками, при необходимости реставрируем работы перед поклейкой трёх изделий, шлифуем, покрываем лаком.': 'Stage 4. We correct mistakes, repair the work if necessary before gluing the three pieces, then sand and varnish them.',
+})
+
+EN['Заниматься маркетри я начала в 40 лет. В то время я работала в камерном театре костюмером. Дети выросли, и у меня появилось свободное время.'] = 'I started doing marquetry at the age of 40. At the time I was working as a costumer in a small theatre. My children had grown up, and I had some free time.'

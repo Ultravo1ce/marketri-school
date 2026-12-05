@@ -317,7 +317,7 @@ T = {
 312: '''When you call, write in a messenger or send an email, your name and contact details are used only to reply and to book you into a class, and are not shared with third parties.''',
 313: '''Website owner''',
 314: '''Full name or company name, tax ID and contact details of the website owner.''',
-315: '''Questions about this policy: <a href="mailto:info@example.ru">info@example.ru</a>.''',
+315: '''Questions about this policy: <a href="mailto:tatiana-gorina@yandex.ru">tatiana-gorina@yandex.ru</a>.''',
 316: '''Which wood species are used in marquetry: light, dark and coloured veneers, burls and how wood changes colour over time. A guide for beginners.''',
 317: '''Veneer species for marquetry: colours, texture and how to choose''',
 318: '''Veneer samples of different wood species''',

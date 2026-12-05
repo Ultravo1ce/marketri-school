@@ -97,10 +97,14 @@ def replace_gallery(html, name, english=False):
     """Refresh gallery markup on a generated home or gallery page."""
     import re
 
-    if name == "index.html":
+    if name in ("index.html", "porody-shpona-dlya-marketri.html"):
         from swatches import replace_swatches
 
         html = replace_swatches(html, english)
+        if name != "index.html":
+            return html
+
+    if name == "index.html":
         anchor = html.index('id="gal"')
         start = html.index('<div class="gallery', anchor)
         end = html.index("</section>", start)
@@ -128,5 +132,5 @@ def replace_gallery(html, name, english=False):
     html = html[:start] + student_grid(english, home=name == "index.html") + "\n  </div>\n" + html[end:]
     if "assets/css/gallery.css" not in html:
         prefix = "../" if english else ""
-        html = html.replace("</head>", f'<link rel="stylesheet" href="{prefix}assets/css/gallery.css?v=matched-viewer-panels">\n</head>', 1)
+        html = html.replace("</head>", f'<link rel="stylesheet" href="{prefix}assets/css/gallery.css?v=site-typography">\n</head>', 1)
     return html

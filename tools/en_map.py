@@ -560,7 +560,6 @@ EN.update({
     'Об авторе': 'About the author',
 })
 
-EN['<a href="https://web.max.ru/" rel="noopener" target="_blank">Открыть MAX</a><br/>Поиск по номеру +7 (926) 150-84-02'] = '<a href="https://web.max.ru/" rel="noopener" target="_blank">Open MAX</a><br/>Find by phone number: +7 (926) 150-84-02'
 
 EN.update({
     'Русские мастера учились и копировали европейские изображения и орнаменты, но вносили и свои российские мотивы.': 'Russian makers learned from and copied European pictures and ornaments, but also brought in Russian motifs of their own.',
@@ -584,3 +583,13 @@ EN.update({
 })
 
 EN['Заниматься маркетри я начала в 40 лет. В то время я работала в камерном театре костюмером. Дети выросли, и у меня появилось свободное время.'] = 'I started doing marquetry at the age of 40. At the time I was working as a costumer in a small theatre. My children had grown up, and I had some free time.'
+
+EN.update({
+    'Читать подробнее': 'Read more',
+    'В маркетри мастер использует натуральный цвет и текстуру дерева.': 'In marquetry, the maker uses the natural colour and texture of wood.',
+    'Виды шпона': 'Types of veneer',
+    'Маркетри — техника наборной мозаики из дерева.': 'Marquetry is a wood mosaic technique.',
+})
+
+EN['Заниматься маркетри я начала в 40 лет. В то время я работала в камерном театре костюмером. Дети выросли, и у меня появилось свободное время. Я стала искать себя в творчестве. Мой брат Виктор, по образованию краснодеревщик, показал мне, как делать из дерева мозаику.'] = 'I started doing marquetry at the age of 40. At the time I was working as a costumer in a small theatre. My children had grown up, and I had some free time. I began looking for a way to express myself creatively. My brother Viktor, a trained cabinetmaker, showed me how to make wood mosaics.'
+EN['Читать подробнее о мастере'] = 'Read more about the master'

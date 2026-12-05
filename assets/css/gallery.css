@@ -148,11 +148,6 @@ body:has(.work-viewer[open]) { overflow: hidden; }
   margin: 0;
 }
 
-.student-gallery-heading > h2 {
-  font-size: clamp(1.55rem, 3.4vw, 2.85rem);
-  line-height: 1.14;
-}
-
 #by-students-t > span { display: block; }
 
 @media (min-width: 64rem) {

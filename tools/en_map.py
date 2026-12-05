@@ -24,7 +24,7 @@ T = {
 19: '''The link may be out of date, or there may be a typo in the address. Start from the home page or take a look at the course.''',
 20: '''Home page''',
 21: '''Privacy''',
-22: '''© 2026 Tatiana Gorina School of Marquetry. Under the auspices of the Taganka Youth Union.''',
+22: '''© 2010 Tatiana Gorina School of Marquetry. Under the auspices of the Taganka Youth Union.''',
 23: '''This site uses cookies and Yandex Metrica to understand which pages are useful. <a href="politika.html">Learn more</a>''',
 24: '''Got it''',
 25: '''Marquetry works by category: panels and pictures, furniture, boxes, chessboards, doors and wall panels, veneer portraits, decor.''',
@@ -387,7 +387,7 @@ assert len(_segs) == len(T) == 378, (len(_segs), len(T))
 EN = {s: T[i] for i, s in enumerate(_segs)}
 EN.update({
     'под эгидой <span>ТАГАНСКОГО МОЛОДЁЖНОГО СОЮЗА</span>': 'under the auspices of the <span>TAGANKA YOUTH UNION</span>',
-    '© 2026 Школа маркетри Татьяны Гориной. Под эгидой ТАГАНСКОГО МОЛОДЁЖНОГО СОЮЗА.': '© 2026 Tatiana Gorina School of Marquetry. Under the auspices of the TAGANKA YOUTH UNION.',
+    '© 2010 Школа маркетри Татьяны Гориной. Под эгидой ТАГАНСКОГО МОЛОДЁЖНОГО СОЮЗА.': '© 2010 Tatiana Gorina School of Marquetry. Under the auspices of the TAGANKA YOUTH UNION.',
 })
 
 EN.update({

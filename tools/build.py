@@ -114,7 +114,7 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
       <p style="margin:0"><a href="tel:{PHONE_HREF}">{PHONE}</a><br><a href="mailto:{EMAIL}">{EMAIL}</a></p>
     </div>
     <nav aria-label="Меню в подвале"><ul>{"".join(f'<li><a href="{u}">{n}</a></li>' for u, n in NAV)}<li><a href="politika.html">Конфиденциальность</a></li></ul></nav>
-    <p style="margin:0;width:100%">© 2026 {NAME}. Под эгидой ТАГАНСКОГО МОЛОДЁЖНОГО СОЮЗА.</p>
+    <p style="margin:0;width:100%">© 2010 {NAME}. Под эгидой ТАГАНСКОГО МОЛОДЁЖНОГО СОЮЗА.</p>
   </div>
 </footer>
 <div class="cookie" id="cookie" hidden>
@@ -196,6 +196,14 @@ STAGES = [
     ("stage-4", "Отделка изделий", "Работаем над ошибками, при необходимости реставрируем работы перед поклейкой трёх изделий, шлифуем, покрываем лаком.",
      "Работаем над ошибками, при необходимости реставрируем работы перед поклейкой трёх изделий, шлифуем, покрываем лаком.", "Три готовых изделия"),
 ]
+
+def stage_card(stage_id, title, summary):
+    return f'''      <li>
+        <h3><a href="obuchenie.html#{stage_id}">{title}</a></h3>
+        <p>{summary}</p>
+      </li>
+'''
+
 
 RUBRICS = [
     ("panno", "Панно и картины", "Пейзажи, натюрморты и орнаменты из шпона — самый известный жанр маркетри. Панно украшают гостиные, кабинеты и спальни."),
@@ -320,6 +328,8 @@ home = f'''
     <h2 id="learn">Курс маркетри</h2>
     <p class="lead">Базовый курс — обучение с нуля.</p>
     <p>Курс состоит из двух тренировочных работ — шахматной доски и розы ветров — и третьей работы на выбор. Умение рисовать необязательно. На время обучения выдаётся материал.</p>
+    <ol class="stages stages--four">
+{"".join(stage_card(sid, title, summary) for sid, title, summary, _, _ in STAGES)}    </ol>
     <a class="text-link" href="obuchenie.html">Подробнее о курсе</a>
   </div>
 </section>

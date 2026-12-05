@@ -76,7 +76,7 @@ def gallery_content(english=False, home=False):
     return "\n".join(result)
 
 
-STUDENT_ORDER = (1, 6, 11, 13, 15, 19, 7, 16, 20, 12, 21, 14, 8, 22, 9, 10, 18, 17, 2, 3, 4)
+STUDENT_ORDER = (1, 6, 11, 13, 15, 19, 16, 20, 12, 21, 14, 8, 22, 9, 10, 18, 17, 2, 3, 4)
 
 
 def student_grid(english, home=False):

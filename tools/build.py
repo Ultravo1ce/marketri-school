@@ -59,7 +59,7 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
         f'<li><a href="{u}"{" aria-current=\"page\"" if u == file else ""}>{n}</a></li>' for u, n in NAV)
     robots = '<meta name="robots" content="noindex, follow">' if (noindex or PREVIEW) else '<meta name="robots" content="index, follow">'
     css_version = {"index.html": "home-copy-type", "master.html": "master-type",
-                   "chto-takoe-marketri.html": "soft-meander", "obuchenie.html": "course-grid",
+                   "chto-takoe-marketri.html": "soft-meander", "obuchenie.html": "course-inlay",
                    "porody-shpona-dlya-marketri.html": "wide-palette"}.get(file, "site-typography")
     html = f'''<!doctype html>
 <html lang="ru">
@@ -400,11 +400,13 @@ learn_page = f'''
 </div>
 <ol class="stages stages--four stages--course">
 {"".join(stage_card(sid, title, summary, course=True) for sid, title, summary, _, _ in STAGES)}</ol>
-<div class="prose prose--lead">
+<div class="prose prose--lead prose--wide course-summary">
 <p>Все свои изделия вы забираете по окончании обучения.</p>
 <p>Желающие могут продлить обучение на тех же условиях, но уже будем делать более сложные работы.</p>
 <p id="enrol">Также есть возможность перед обучением познакомиться и посмотреть мастерскую и работы. Мне есть что показать, а вам — посмотреть и оценить мастерство.</p>
-</div></article>
+</div>
+<img class="marquetry-border" src="img/marquetry-lozenges.webp" alt="" width="1920" height="160" decoding="async">
+</article>
 '''
 page("obuchenie.html", "Курс маркетри в Москве — Школа Татьяны Гориной",
      "Базовый курс маркетри в Москве: четыре этапа и три изделия. Вы сделаете шахматную доску, розу ветров и работу на выбор.",

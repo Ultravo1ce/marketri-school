@@ -58,7 +58,8 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
     nav = "".join(
         f'<li><a href="{u}"{" aria-current=\"page\"" if u == file else ""}>{n}</a></li>' for u, n in NAV)
     robots = '<meta name="robots" content="noindex, follow">' if (noindex or PREVIEW) else '<meta name="robots" content="index, follow">'
-    css_version = {"master.html": "master-type", "chto-takoe-marketri.html": "marquetry-overview"}.get(file, "site-typography")
+    css_version = {"index.html": "home-copy-type", "master.html": "master-type",
+                   "chto-takoe-marketri.html": "marquetry-overview"}.get(file, "site-typography")
     html = f'''<!doctype html>
 <html lang="ru">
 <head>

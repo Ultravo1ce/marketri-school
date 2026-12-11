@@ -67,7 +67,10 @@
     const workTitle = card.querySelector('b').textContent;
     return card.dataset.photos.split(' ').map(src => ({src, title: workTitle}));
   });
-  connectGallery('[data-student-photo]', card => [{src: card.href, title: card.dataset.album}]);
+  connectGallery('[data-student-photo]', card => {
+    const sources = card.dataset.studentPhotos?.split(' ') ?? [card.href];
+    return sources.map(src => ({src, title: card.dataset.album}));
+  });
 
   controls.close.addEventListener('click', () => viewer.close());
   controls.previous.addEventListener('click', () => showPhoto(index - 1));

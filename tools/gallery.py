@@ -72,7 +72,7 @@ def gallery_content(english=False, home=False):
         <button type="button" data-action="in" aria-label="{zoom_in}">+</button>
       </div>
     </dialog>
-    <script src="{prefix}assets/js/gallery.js?v=full-works" defer></script>""")
+    <script src="{prefix}assets/js/gallery.js?v=student-series" defer></script>""")
     return "\n".join(result)
 
 
@@ -90,6 +90,14 @@ def student_grid(english, home=False):
         alt = f"Photo {position}" if english else f"Фото {position}"
         cards.append(f'<a class="rubric work-card" href="{href}"{attributes}><figure>'
                      f'<img src="{image}-preview.webp" alt="{alt}" loading="lazy" decoding="async"></figure></a>')
+    if not home:
+        title = ("Реставрация столика (этажерка), автор — ученик Андрей.", "Restoration of a tiered side table by Andrey, a student.")[int(english)]
+        base = f"{prefix}img/students/andrey-table"
+        photos = " ".join(f"{base}-{number}.webp" for number in range(1, 5))
+        cards.append(f'<a class="rubric work-card" href="{base}-1.webp" id="student-andrey-table" '
+                     f'data-student-photo data-album="{title}" data-student-photos="{photos}"><figure>'
+                     f'<img src="{base}-preview.webp" alt="" loading="lazy" decoding="async">'
+                     f'<figcaption><b>{title}</b></figcaption></figure></a>')
     return '<div class="gallery work-grid student-grid">' + "".join(cards) + '</div>'
 
 

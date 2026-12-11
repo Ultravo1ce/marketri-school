@@ -305,6 +305,10 @@ a.rubric:hover figcaption b { text-decoration: underline; text-underline-offset:
 .rubrics a:hover { border-color: var(--ink); }
 
 .stages h3 a { color: var(--ink); text-decoration: none; }
+.stages--four li::before { color: var(--accent); }
+.stages--four :is(h2, h3) { color: var(--walnut); }
+.stages--four h3 a { color: inherit; }
+.stages.stages--four li > p { color: color-mix(in srgb, var(--walnut), var(--muted)); }
 .stages h3 a:hover { text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px; }
 
 

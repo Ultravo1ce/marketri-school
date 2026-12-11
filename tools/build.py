@@ -59,7 +59,7 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
         f'<li><a href="{u}"{" aria-current=\"page\"" if u == file else ""}>{n}</a></li>' for u, n in NAV)
     robots = '<meta name="robots" content="noindex, follow">' if (noindex or PREVIEW) else '<meta name="robots" content="index, follow">'
     css_version = {"index.html": "home-copy-type", "master.html": "master-type",
-                   "chto-takoe-marketri.html": "soft-meander", "obuchenie.html": "detail-copy-type",
+                   "chto-takoe-marketri.html": "soft-meander", "obuchenie.html": "course-grid",
                    "porody-shpona-dlya-marketri.html": "wide-palette"}.get(file, "site-typography")
     html = f'''<!doctype html>
 <html lang="ru">
@@ -200,9 +200,11 @@ STAGES = [
      "Работаем над ошибками, при необходимости реставрируем работы перед поклейкой трёх изделий, шлифуем, покрываем лаком.", "Три готовых изделия"),
 ]
 
-def stage_card(stage_id, title, summary):
-    return f'''      <li>
-        <h3><a href="obuchenie.html#{stage_id}">{title}</a></h3>
+def stage_card(stage_id, title, summary, *, course=False):
+    item_id = f' id="{stage_id}"' if course else ""
+    heading = f'<h2>{title}</h2>' if course else f'<h3><a href="obuchenie.html#{stage_id}">{title}</a></h3>'
+    return f'''      <li{item_id}>
+        {heading}
         <p>{summary}</p>
       </li>
 '''
@@ -392,13 +394,13 @@ learn_page = f'''
   {crumbs_html(c)}
   <h1>Курс маркетри</h1>
 </div></div>
-<article class="wrap"><div class="prose prose--lead">
+<article class="wrap"><div class="prose prose--lead prose--wide" style="padding-bottom:0">
 <p>Базовый курс — обучение с нуля.</p>
 <p>Курс состоит из двух тренировочных работ — шахматной доски и розы ветров — и третьей работы на выбор. Умение рисовать необязательно. На время обучения выдаётся материал.</p>
-<p id="stage-1">1-й этап. Учимся работать с фанерным ножом и делаем шахматную доску.</p>
-<p id="stage-2">2-й этап. Ставим руку: учимся правильно держать резак и резать им, делаем розу ветров.</p>
-<p id="stage-3">3-й этап. Выбираем рисунок средней сложности и учимся разбивать его на фрагменты и подбирать шпон. А также знакомимся с древним способом создавать объём раскалённым песком.</p>
-<p id="stage-4">4-й этап. Работаем над ошибками, при необходимости реставрируем работы перед поклейкой трёх изделий, шлифуем, покрываем лаком.</p>
+</div>
+<ol class="stages stages--four stages--course">
+{"".join(stage_card(sid, title, summary, course=True) for sid, title, summary, _, _ in STAGES)}</ol>
+<div class="prose prose--lead">
 <p>Все свои изделия вы забираете по окончании обучения.</p>
 <p>Желающие могут продлить обучение на тех же условиях, но уже будем делать более сложные работы.</p>
 <p id="enrol">Также есть возможность перед обучением познакомиться и посмотреть мастерскую и работы. Мне есть что показать, а вам — посмотреть и оценить мастерство.</p>

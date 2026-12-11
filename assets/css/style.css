@@ -46,6 +46,7 @@ h3 { font-size: 1.5rem; font-weight: 400; }
 p { margin: 0 0 1em; max-width: 66ch; }
 .lead,
 .prose--lead > p,
+.stages--course p,
 :is([aria-labelledby="what"], [aria-labelledby="woods"]) .section-copy > p,
 [aria-labelledby="learn"] :is(.wrap > p, .stages li > p) {
   font-size: clamp(1.1rem, 1.6vw, 1.25rem);
@@ -246,7 +247,7 @@ p { margin: 0 0 1em; max-width: 66ch; }
 .stages li { counter-increment: stage; border-top: 1px solid var(--ink); padding-top: 20px; }
 .stages li::before { content: "Этап " counter(stage); display: block; font-size: .9rem; color: var(--muted); margin-bottom: 10px; }
 :lang(en) .stages li::before { content: "Stage " counter(stage); }
-.stages h3 { font-size: 1.75rem; font-weight: 300; margin-bottom: .4em; }
+.stages :is(h3, h2) { font-size: 1.75rem; font-weight: 300; letter-spacing: normal; margin-bottom: .4em; }
 .stages p { margin: 0 0 .6em; }
 .stages .result { color: var(--muted); font-size: .95rem; }
 .stages--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }

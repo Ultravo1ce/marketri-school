@@ -197,7 +197,8 @@ p { margin: 0 0 1em; max-width: 66ch; }
 /* Статья */
 .prose { max-width: 68ch; padding-bottom: clamp(56px, 8vw, 112px); }
 .marquetry-overview > .prose { max-width: none; padding-bottom: 0; }
-.marquetry-overview .prose > p { max-width: none; }
+.prose--wide,
+:is(.marquetry-overview .prose, .prose--wide) > p { max-width: none; }
 .marquetry-overview .prose p:last-child { margin-bottom: 0; }
 .marquetry-border {
   display: block;
@@ -209,7 +210,8 @@ p { margin: 0 0 1em; max-width: 66ch; }
   opacity: .84;
 }
 @media (min-width: 760px) {
-  .marquetry-overview .prose { text-align: justify; hyphens: auto; }
+  .marquetry-overview .prose,
+  .prose--wide { text-align: justify; hyphens: auto; }
 }
 .prose h2 { margin-top: 1.6em; }
 .prose ol, .prose ul { padding-left: 1.2em; margin: 0 0 1em; }

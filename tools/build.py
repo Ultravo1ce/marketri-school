@@ -60,7 +60,7 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
     robots = '<meta name="robots" content="noindex, follow">' if (noindex or PREVIEW) else '<meta name="robots" content="index, follow">'
     css_version = {"index.html": "home-copy-type", "master.html": "master-type",
                    "chto-takoe-marketri.html": "soft-meander", "obuchenie.html": "detail-copy-type",
-                   "porody-shpona-dlya-marketri.html": "detail-copy-type"}.get(file, "site-typography")
+                   "porody-shpona-dlya-marketri.html": "wide-palette"}.get(file, "site-typography")
     html = f'''<!doctype html>
 <html lang="ru">
 <head>
@@ -578,7 +578,7 @@ for a in ARTICLES:
 {a["body"]}'''
     meta = "" if palette_copy else "<p class='meta'>Школа маркетри Татьяны Гориной, 9 ноября 2026</p>"
     links = "" if palette_copy else related(a["file"])
-    prose_class = "prose prose--lead" if palette_copy else "prose"
+    prose_class = "prose prose--lead prose--wide" if palette_copy else "prose"
     prose_style = ' style="padding-bottom:0"' if palette_copy else ""
     swatch_section = '''<section class="section" aria-labelledby="veneer-samples-title">
 <h2 id="veneer-samples-title">Виды шпона</h2>

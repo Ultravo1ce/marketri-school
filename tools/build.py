@@ -58,6 +58,7 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
     nav = "".join(
         f'<li><a href="{u}"{" aria-current=\"page\"" if u == file else ""}>{n}</a></li>' for u, n in NAV)
     robots = '<meta name="robots" content="noindex, follow">' if (noindex or PREVIEW) else '<meta name="robots" content="index, follow">'
+    css_version = {"master.html": "master-type", "chto-takoe-marketri.html": "marquetry-overview"}.get(file, "site-typography")
     html = f'''<!doctype html>
 <html lang="ru">
 <head>
@@ -89,7 +90,7 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Spectral:ital,wght@0,300;0,400;1,300&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v={'master-type' if file == 'master.html' else 'site-typography'}">
+<link rel="stylesheet" href="assets/css/style.css?v={css_version}">
 {"".join(ld(s) for s in schema)}
 <!-- Яндекс Метрика: вставить код счётчика сюда (см. README) -->
 </head>
@@ -549,13 +550,15 @@ about = f'''
   {crumbs_html(c)}
   <h1>Что такое маркетри?</h1>
 </div></div>
-<article class="wrap"><div class="prose">
+<article class="wrap marquetry-overview"><div class="prose">
 <p>Маркетри — техника наборной мозаики из дерева. Изображение собирают из тонких пластинок шпона ценных пород: каждая порода даёт свой цвет, глубину, текстуру, а мастер подбирает их, как художник — краски.</p>
 <p>Расцвет техники пришёлся на Францию XII–XIII веков, где ею украшали дворцовую мебель. В Россию это ремесло пришло в эпоху Петра I. Именно петровская эпоха стала фундаментом будущего расцвета отечественного маркетри. Русские мастера не только учились и копировали европейские изображения и орнаменты, но и вносили свои российские мотивы.</p>
 <p>История упоминает, что в египетских пирамидах нашли вставки из чёрного дерева для трона, датируемые временем до нашей эры, так что это очень древнее искусство.</p>
 <p>Существует несколько стилей в наборной мозаике: маркетри, интарсия, инкрустация, чертозианская мозаика (пиленая и резанная резаком). В наборной мозаике также используют другие материалы: перламутр, металл, кость, панцирь черепахи, камни.</p>
 <p>Сегодня маркетри — редкое ремесло, незаслуженно забытое. В этом ремесле важны терпение, точность, аккуратность и умение чувствовать материал.</p>
-</div></article>
+</div>
+<img class="marquetry-border" src="img/marquetry-meander.webp" alt="" width="1920" height="158" decoding="async">
+</article>
 '''
 page(about_file, "Что такое маркетри?", "Маркетри — техника наборной мозаики из дерева.",
      about, [crumbs_ld(c)])

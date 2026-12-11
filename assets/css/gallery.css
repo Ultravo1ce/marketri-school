@@ -11,6 +11,7 @@
   background: var(--bg);
 }
 .student-grid .work-card img { background: var(--bg-2); }
+.work-grid .work-card figcaption { text-align: center; }
 .work-grid .work-card figcaption span { display: block; }
 .work-viewer {
   box-sizing: border-box;

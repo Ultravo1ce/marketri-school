@@ -132,5 +132,5 @@ def replace_gallery(html, name, english=False):
     html = html[:start] + student_grid(english, home=name == "index.html") + "\n  </div>\n" + html[end:]
     if "assets/css/gallery.css" not in html:
         prefix = "../" if english else ""
-        html = html.replace("</head>", f'<link rel="stylesheet" href="{prefix}assets/css/gallery.css?v=site-typography">\n</head>', 1)
+        html = html.replace("</head>", f'<link rel="stylesheet" href="{prefix}assets/css/gallery.css?v=centered-captions">\n</head>', 1)
     return html

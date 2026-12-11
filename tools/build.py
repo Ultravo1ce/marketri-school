@@ -59,7 +59,8 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
         f'<li><a href="{u}"{" aria-current=\"page\"" if u == file else ""}>{n}</a></li>' for u, n in NAV)
     robots = '<meta name="robots" content="noindex, follow">' if (noindex or PREVIEW) else '<meta name="robots" content="index, follow">'
     css_version = {"index.html": "home-copy-type", "master.html": "master-type",
-                   "chto-takoe-marketri.html": "marquetry-overview"}.get(file, "site-typography")
+                   "chto-takoe-marketri.html": "detail-copy-type", "obuchenie.html": "detail-copy-type",
+                   "porody-shpona-dlya-marketri.html": "detail-copy-type"}.get(file, "site-typography")
     html = f'''<!doctype html>
 <html lang="ru">
 <head>
@@ -391,7 +392,7 @@ learn_page = f'''
   {crumbs_html(c)}
   <h1>Курс маркетри</h1>
 </div></div>
-<article class="wrap"><div class="prose">
+<article class="wrap"><div class="prose prose--lead">
 <p>Базовый курс — обучение с нуля.</p>
 <p>Курс состоит из двух тренировочных работ — шахматной доски и розы ветров — и третьей работы на выбор. Умение рисовать необязательно. На время обучения выдаётся материал.</p>
 <p id="stage-1">1-й этап. Учимся работать с фанерным ножом и делаем шахматную доску.</p>
@@ -551,7 +552,7 @@ about = f'''
   {crumbs_html(c)}
   <h1>Что такое маркетри?</h1>
 </div></div>
-<article class="wrap marquetry-overview"><div class="prose">
+<article class="wrap marquetry-overview"><div class="prose prose--lead">
 <p>Маркетри — техника наборной мозаики из дерева. Изображение собирают из тонких пластинок шпона ценных пород: каждая порода даёт свой цвет, глубину, текстуру, а мастер подбирает их, как художник — краски.</p>
 <p>Расцвет техники пришёлся на Францию XII–XIII веков, где ею украшали дворцовую мебель. В Россию это ремесло пришло в эпоху Петра I. Именно петровская эпоха стала фундаментом будущего расцвета отечественного маркетри. Русские мастера не только учились и копировали европейские изображения и орнаменты, но и вносили свои российские мотивы.</p>
 <p>История упоминает, что в египетских пирамидах нашли вставки из чёрного дерева для трона, датируемые временем до нашей эры, так что это очень древнее искусство.</p>
@@ -577,6 +578,7 @@ for a in ARTICLES:
 {a["body"]}'''
     meta = "" if palette_copy else "<p class='meta'>Школа маркетри Татьяны Гориной, 9 ноября 2026</p>"
     links = "" if palette_copy else related(a["file"])
+    prose_class = "prose prose--lead" if palette_copy else "prose"
     prose_style = ' style="padding-bottom:0"' if palette_copy else ""
     swatch_section = '''<section class="section" aria-labelledby="veneer-samples-title">
 <h2 id="veneer-samples-title">Виды шпона</h2>
@@ -588,7 +590,7 @@ for a in ARTICLES:
   <h1>{title}</h1>
   {meta}
 </div></div>
-<article class="wrap"><div class="prose"{prose_style}>
+<article class="wrap"><div class="{prose_class}"{prose_style}>
 {content}
 </div>
 {swatch_section}

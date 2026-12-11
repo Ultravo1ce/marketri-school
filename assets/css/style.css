@@ -45,6 +45,7 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 3rem); letter-spacing: -.01em; }
 h3 { font-size: 1.5rem; font-weight: 400; }
 p { margin: 0 0 1em; max-width: 66ch; }
 .lead,
+.prose--lead > p,
 :is([aria-labelledby="what"], [aria-labelledby="woods"]) .section-copy > p,
 [aria-labelledby="learn"] :is(.wrap > p, .stages li > p) {
   font-size: clamp(1.1rem, 1.6vw, 1.25rem);

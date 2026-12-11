@@ -1,55 +1,55 @@
 panno
-83|Светлая лошадь|Light horse portrait
-62 34|Два петуха|Two roosters
-71|Гусь над озером|Goose above a lake
-75|Рыжая лошадь|Chestnut horse portrait
-9|Тёмная лошадь|Dark horse portrait
+83|Белая лошадь|White Horse
+75|Ганноверская лошадь|Hanoverian Horse
+9|Ахалтекинская лошадь|Akhal-Teke Horse
+76|Чистокровная верховая лошадь|Thoroughbred Horse
+62 34|Бой петухов|Fighting Roosters
+71|Селезень|Drake
 12|Утки в полёте|Ducks in flight
-82|Хищная птица с птенцами|Bird of prey with chicks
-11|Белая цапля|White heron
-76|Лошадь в пейзаже|Horse in a landscape
-54|Лев|Lion
-60|Портрет собаки|Dog portrait
-77|Портрет бородатого мужчины|Portrait of a bearded man
-26|Белые птицы среди деревьев|White birds among trees
-84|Голубь|Dove
-27|Панно с двумя фигурами|Panel with two figures
-57|Распятие|Crucifixion
-73|Пейзаж с тающими часами|Landscape with melting clocks
-95|Горный пейзаж с оленями|Mountain landscape with deer
+82|Сокол с птенцами|Falcon with Chicks
+11|Журавль на реке|Crane on the River
 52|Лебеди в орнаменте|Swans in an ornamental design
+84|Голубь|Dove
+54|Лев|Lion
+60|Бульмастиф|Bullmastiff
+95|Горный пейзаж с оленями|Mountain landscape with deer
+77|Библейский сюжет|Biblical Scene
+57|По сюжету С. Дали «Летящий крест»|After Salvador Dalí: The Flying Cross
+73|По сюжету С. Дали «Часы»|After Salvador Dalí: Clocks
+27|Возлюбленные|Lovers
 mebel
 89 45 42|Фасады с цветочным медальоном|Furniture fronts with a floral medallion
+20|Рубашки на шкаф с орнаментом|Ornamental Veneer Layups for a Cabinet
+14|Наборная рубашка на двери|Marquetry Veneer Layup for Doors
+19|Набор на потолок|Marquetry for a Ceiling
+51 36|Вставка в ступени лестницы — интарсия|Intarsia Inlay for Stair Treads
+96 17|Ширма «Восточные мотивы»|Eastern Motifs Folding Screen
+88|Шкаф и круглый столик|Wardrobe and round table
+87|Тумба с орнаментом|Cabinet with an ornament
 50|Столик с осенними листьями|Table with autumn leaves
 63 64 65|Большой стол с наборной столешницей|Large marquetry table
 69 66 68|Круглая столешница с розеткой|Round tabletop with a rosette
-30|Столик на станине швейной машины|Table on a sewing machine base
-88|Шкаф и круглый столик|Wardrobe and round table
-87|Тумба с орнаментом|Cabinet with an ornament
+39|Наборная столешница (рубашка) с магнолией|Magnolia Marquetry Tabletop Layup
 29|Столешница со спиралью|Spiral tabletop
 38 37|Круглая столешница в мастерской|Round tabletop in the workshop
 40 41|Круглый столик с лотосами|Round table with lotuses
-20|Парные панели с венками|Paired panels with wreaths
-19|Панели с лучевым узором|Panels with a starburst pattern
-14|Парные панели с расходящимися лучами|Paired panels with radiating lines
+30|Столик на станине швейной машины|Table on a sewing machine base
 78 79|Геометрический набор|Geometric veneer pattern
-51 36|Цветочный бордюр|Floral border
 35|Узор из восьмиугольников|Octagonal pattern
-39|Овальная вставка с белыми цветами|Oval insert with white flowers
 15|Образцы орнаментов|Ornament samples
 16|Образцы бордюров|Border samples
 dekor
-25 23 24|Декоративные блюда|Decorative dishes
-33|Шкатулка с птицами|Box with birds
-55|Букет лилий|Bouquet of lilies
+55|Букет с тигровыми лилиями|Bouquet with Tiger Lilies
+1|Мальва|Hollyhock
 80|Жёлтые цветы|Yellow flowers
 90|Хризантемы|Chrysanthemums
 91|Розы|Roses
 92|Нарциссы|Daffodils
-81|Розовый цветок с улиткой|Pink flower with a snail
-1|Мальвы|Hollyhocks
-10|Белые цветы на тёмном фоне|White flowers on a dark ground
+81|Водный цветок с улиткой|Aquatic Flower with a Snail
+10|Магнолия|Magnolia
 5|Натюрморт с букетом и фруктами|Still life with flowers and fruit
-59|Натюрморт с ананасом|Still life with pineapple
-56|Натюрморт с дыней|Still life with melon
-96|Диптих с лотосами|Lotus diptych
+59|Натюрморт с дыней|Still Life with Melon
+56|Натюрморт с ананасом|Still Life with Pineapple
+26|Декоративное панно с перламутром|Decorative Panel with Mother-of-Pearl
+25 23 24|Подарочные подносы|Gift Trays
+33|Шкатулка с птицами|Box with birds

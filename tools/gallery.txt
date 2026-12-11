@@ -27,7 +27,7 @@ mebel
 88|Шкаф и круглый столик|Wardrobe and round table
 87|Тумба с орнаментом|Cabinet with an ornament
 50|Столик с осенними листьями|Table with autumn leaves
-63 64 65|Большой стол с наборной столешницей|Large marquetry table
+63 64 65 97|Большой стол с наборной столешницей|Large marquetry table
 69 66 68|Круглая столешница с розеткой|Round tabletop with a rosette
 39|Наборная столешница (рубашка) с магнолией|Magnolia Marquetry Tabletop Layup
 29|Столешница со спиралью|Spiral tabletop

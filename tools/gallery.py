@@ -35,11 +35,12 @@ def gallery_content(english=False, home=False):
         return f'<img src="{asset(number, has_preview)}" alt="" loading="lazy" decoding="async">'
 
     if home:
-        featured = {"9", "82", "55", "91", "81", "59"}
+        featured = ("9", "82", "55", "84", "81", "59")
+        by_number = {number: (key, labels) for key, works in WORKS.items() for number, labels in works}
         return '<div class="gallery work-grid">' + "".join(
             f'<a class="rubric work-card" href="galereya.html?r={key}#work-{int(number):02d}"><figure>{image(number)}'
             f'<figcaption><b>{escape(labels[lang])}</b></figcaption></figure></a>'
-            for key, works in WORKS.items() for number, labels in works if number in featured
+            for number in featured for key, labels in [by_number[number]]
         ) + '</div>'
 
     nav = [(key, labels[lang]) for key, labels in CATEGORIES.items()]

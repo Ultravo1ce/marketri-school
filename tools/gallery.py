@@ -53,7 +53,14 @@ def gallery_content(english=False, home=False):
     result.append('</ul></nav>\n</div></div>')
     for key, label in nav:
         result.append(f'<section class="section" id="{key}" data-rubric="{key}" aria-labelledby="{key}-t"><div class="wrap">')
-        result.append(f'<h2 id="{key}-t">{label}</h2><div class="gallery work-grid">')
+        result.append(f'<h2 id="{key}-t">{label}</h2>')
+        if key == "mebel":
+            descriptions = (
+                "Выполняем наборы любой сложности: столешницы, кессонные потолки, фасады, бордюры, стеновые панели, орнаменты и др., а также панно больших размеров.",
+                "We create marquetry of any complexity for tabletops, coffered ceilings, cabinet fronts, borders, wall panelling and ornaments. We also make large decorative panels.",
+            )
+            result.append(f'<div class="section-copy"><p>{descriptions[lang]}</p></div>')
+        result.append('<div class="gallery work-grid">')
         for number, labels in WORKS[key]:
             title = escape(labels[lang])
             src = asset(number)

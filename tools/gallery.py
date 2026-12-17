@@ -35,7 +35,7 @@ def gallery_content(english=False, home=False):
         return f'<img src="{asset(number, has_preview)}" alt="" loading="lazy" decoding="async">'
 
     if home:
-        featured = {"83", "82", "55", "91", "81", "59"}
+        featured = {"9", "82", "55", "91", "81", "59"}
         return '<div class="gallery work-grid">' + "".join(
             f'<a class="rubric work-card" href="galereya.html?r={key}#work-{int(number):02d}"><figure>{image(number)}'
             f'<figcaption><b>{escape(labels[lang])}</b></figcaption></figure></a>'

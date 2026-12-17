@@ -13,31 +13,33 @@ for line in Path(__file__).with_name("gallery.txt").read_text(encoding="utf-8").
         category = line
     else:
         numbers, ru, en = line.split("|")
-        WORKS[category].append((numbers.split(), (ru, en)))
+        WORKS[category].extend((number, (ru, en)) for number in numbers.split())
 
 
 def gallery_content(english=False, home=False):
     lang = int(english)
     prefix = "../" if english else ""
-    all_works, students, photo, previous, following, close, zoom_out, zoom_in, reset = (
-        ("All work", "Student work and the creative process", "Photos", "Previous photo", "Next photo", "Close", "Zoom out", "Zoom in", "Fit to screen")
+    all_works, students, previous, following, close, zoom_out, zoom_in, reset = (
+        ("All work", "Student work and the creative process", "Previous photo", "Next photo", "Close", "Zoom out", "Zoom in", "Fit to screen")
         if english else
-        ("Все работы", "Работы учеников и рабочий процесс", "Фото", "Предыдущее фото", "Следующее фото", "Закрыть", "Уменьшить", "Увеличить", "Вписать в окно")
+        ("Все работы", "Работы учеников и рабочий процесс", "Предыдущее фото", "Следующее фото", "Закрыть", "Уменьшить", "Увеличить", "Вписать в окно")
     )
 
     def asset(number, preview=False):
         suffix = "-preview" if preview else ""
         return f"{prefix}img/works/{int(number):02d}{suffix}.webp"
 
-    def image(number, title):
-        return f'<img src="{asset(number, True)}" alt="" loading="lazy" decoding="async">'
+    def image(number):
+        preview = f"img/works/{int(number):02d}-preview.webp"
+        has_preview = (Path(__file__).resolve().parents[1] / preview).is_file()
+        return f'<img src="{asset(number, has_preview)}" alt="" loading="lazy" decoding="async">'
 
     if home:
-        covers = {"panno": "62", "mebel": "69", "dekor": "91"}
+        featured = {"83", "82", "55", "91", "81", "59"}
         return '<div class="gallery work-grid">' + "".join(
-            f'<a class="rubric work-card" href="galereya.html?r={key}"><figure>{image(covers[key], labels[lang])}'
-            f'<figcaption><b>{labels[lang]}</b></figcaption></figure></a>'
-            for key, labels in CATEGORIES.items()
+            f'<a class="rubric work-card" href="galereya.html?r={key}#work-{int(number):02d}"><figure>{image(number)}'
+            f'<figcaption><b>{escape(labels[lang])}</b></figcaption></figure></a>'
+            for key, works in WORKS.items() for number, labels in works if number in featured
         ) + '</div>'
 
     nav = [(key, labels[lang]) for key, labels in CATEGORIES.items()]
@@ -52,13 +54,11 @@ def gallery_content(english=False, home=False):
     for key, label in nav:
         result.append(f'<section class="section" id="{key}" data-rubric="{key}" aria-labelledby="{key}-t"><div class="wrap">')
         result.append(f'<h2 id="{key}-t">{label}</h2><div class="gallery work-grid">')
-        for numbers, labels in WORKS[key]:
-            title = escape(labels[lang], quote=True)
-            cover = numbers[0]
-            paths = " ".join(asset(number) for number in numbers)
-            count = f'<span>{photo} · {len(numbers)}</span>' if len(numbers) > 1 else ""
-            result.append(f'<a class="rubric work-card" href="{asset(cover)}" data-photos="{paths}"><figure>'
-                          f'{image(cover, title)}<figcaption><b>{title}</b>{count}</figcaption></figure></a>')
+        for number, labels in WORKS[key]:
+            title = escape(labels[lang])
+            src = asset(number)
+            result.append(f'<a class="rubric work-card" id="work-{int(number):02d}" href="{src}" data-photos="{src}"><figure>'
+                          f'{image(number)}<figcaption><b>{title}</b></figcaption></figure></a>')
         result.append('</div></div></section>')
     result.append(f"""<dialog class="work-viewer" aria-labelledby="work-viewer-title">
       <div class="work-viewer-bar"><h2 id="work-viewer-title"></h2><button type="button" data-action="close" aria-label="{close}" autofocus>×</button></div>
@@ -93,11 +93,13 @@ def student_grid(english, home=False):
     if not home:
         title = ("Реставрация столика (этажерка), автор — ученик Андрей.", "Restoration of a tiered side table by Andrey, a student.")[int(english)]
         base = f"{prefix}img/students/andrey-table"
-        photos = " ".join(f"{base}-{number}.webp" for number in range(1, 5))
-        cards.append(f'<a class="rubric work-card" href="{base}-1.webp" id="student-andrey-table" '
-                     f'data-student-photo data-album="{title}" data-student-photos="{photos}"><figure>'
-                     f'<img src="{base}-preview.webp" alt="" loading="lazy" decoding="async">'
-                     f'<figcaption><b>{title}</b></figcaption></figure></a>')
+        for number in range(1, 5):
+            src = f"{base}-{number}.webp"
+            card_id = "student-andrey-table" if number == 1 else f"student-andrey-table-{number}"
+            cards.append(f'<a class="rubric work-card" href="{src}" id="{card_id}" '
+                         f'data-student-photo data-album="{title}"><figure>'
+                         f'<img src="{src}" alt="" loading="lazy" decoding="async">'
+                         f'<figcaption><b>{title}</b></figcaption></figure></a>')
     return '<div class="gallery work-grid student-grid">' + "".join(cards) + '</div>'
 
 

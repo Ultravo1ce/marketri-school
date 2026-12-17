@@ -593,3 +593,7 @@ EN.update({
 
 EN['Заниматься маркетри я начала в 40 лет. В то время я работала в камерном театре костюмером. Дети выросли, и у меня появилось свободное время. Я стала искать себя в творчестве. Мой брат Виктор, по образованию краснодеревщик, показал мне, как делать из дерева мозаику.'] = 'I started doing marquetry at the age of 40. At the time I was working as a costumer in a small theatre. My children had grown up, and I had some free time. I began looking for a way to express myself creatively. My brother Viktor, a trained cabinetmaker, showed me how to make wood mosaics.'
 EN['Читать подробнее о мастере'] = 'Read more about the master'
+
+EN.update({
+    'Две ученицы школы работают со шпоном в мастерской': 'Two students working with veneer in the marquetry studio',
+})

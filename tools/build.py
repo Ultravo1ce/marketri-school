@@ -58,7 +58,7 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
     nav = "".join(
         f'<li><a href="{u}"{" aria-current=\"page\"" if u == file else ""}>{n}</a></li>' for u, n in NAV)
     robots = '<meta name="robots" content="noindex, follow">' if (noindex or PREVIEW) else '<meta name="robots" content="index, follow">'
-    css_version = {"index.html": "course-intro-wide", "master.html": "master-type",
+    css_version = {"index.html": "course-hero-photo", "master.html": "master-type",
                    "chto-takoe-marketri.html": "soft-meander", "obuchenie.html": "stage-text-colors",
                    "porody-shpona-dlya-marketri.html": "wide-palette"}.get(file, "site-typography")
     html = f'''<!doctype html>
@@ -285,9 +285,9 @@ home = f'''
     </div>
     <figure class="inlay">
       <picture>
-        <source media="(max-width: 600px) and (max-resolution: 2dppx)" srcset="img/hero-panel-640.webp" type="image/webp">
-        <source srcset="img/hero-panel-1152.webp" type="image/webp">
-        <img src="img/hero-panel.jpg" alt="Два петуха на панно в технике маркетри из деревянного шпона" width="1152" height="1152" fetchpriority="high">
+        <source media="(max-width: 600px) and (max-resolution: 2dppx)" srcset="img/hero-students-640.webp" type="image/webp">
+        <source srcset="img/hero-students-1152.webp" type="image/webp">
+        <img src="img/hero-students-1152.webp" alt="Две ученицы школы работают со шпоном в мастерской" width="1152" height="648" fetchpriority="high">
       </picture>
     </figure>
   </div>

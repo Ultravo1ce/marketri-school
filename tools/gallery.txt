@@ -8,7 +8,6 @@ panno
 12|Утки в полёте|Ducks in flight
 82|Сокол с птенцами|Falcon with Chicks
 11|Журавль на реке|Crane on the River
-52|Лебеди в орнаменте|Swans in an ornamental design
 84|Голубь|Dove
 54|Лев|Lion
 60|Бульмастиф|Bullmastiff
@@ -41,7 +40,6 @@ mebel
 dekor
 55|Букет с тигровыми лилиями|Bouquet with Tiger Lilies
 1|Мальва|Hollyhock
-80|Жёлтые цветы|Yellow flowers
 90|Хризантемы|Chrysanthemums
 91|Розы|Roses
 92|Нарциссы|Daffodils

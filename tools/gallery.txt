@@ -17,6 +17,7 @@ panno
 73|По сюжету С. Дали «Часы»|After Salvador Dalí: Clocks
 27|Возлюбленные|Lovers
 mebel
+98|Фасады кухни «Пейзаж с голубями»|Kitchen cabinet fronts ‘Landscape with Doves’
 89 45 42|Фасады с цветочным медальоном|Furniture fronts with a floral medallion
 20|Рубашки на шкаф с орнаментом|Ornamental Veneer Layups for a Cabinet
 14|Наборная рубашка на двери|Marquetry Veneer Layup for Doors

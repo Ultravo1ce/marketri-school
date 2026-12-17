@@ -12,7 +12,7 @@ panno
 54|Лев|Lion
 60|Бульмастиф|Bullmastiff
 95|Горный пейзаж с оленями|Mountain landscape with deer
-77|Библейский сюжет|Biblical Scene
+77|Библейский сюжет «Вседержитель»|Biblical Scene: The Almighty
 57|По сюжету С. Дали «Летящий крест»|After Salvador Dalí: The Flying Cross
 73|По сюжету С. Дали «Часы»|After Salvador Dalí: Clocks
 27|Возлюбленные|Lovers
@@ -53,3 +53,4 @@ dekor
 26|Декоративное панно с перламутром|Decorative Panel with Mother-of-Pearl
 25 23 24|Подарочные подносы|Gift Trays
 33|Шкатулка с птицами|Box with birds
+100|В коллекции Андрияки|In Andriyaka’s Collection

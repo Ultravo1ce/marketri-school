@@ -111,6 +111,14 @@ def build():
                     continue
                 if v.startswith(("assets/", "img/", "favicon", "apple-touch", "site.webmanifest", "icon-512")):
                     tag[a] = "../" + v
+        for video in soup.select(".course-video video"):
+            video.append(soup.new_tag("track", attrs={
+                "kind": "subtitles",
+                "src": "../assets/video/marketri.en.vtt",
+                "srclang": "en",
+                "label": "English",
+                "default": "",
+            }))
         # адреса и язык
         s = str(soup)
         s = s.replace('content="ru_RU"', 'content="en_US"')

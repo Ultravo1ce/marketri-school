@@ -16,6 +16,7 @@ panno
 57|По сюжету С. Дали «Летящий крест»|After Salvador Dalí: The Flying Cross
 73|По сюжету С. Дали «Часы»|After Salvador Dalí: Clocks
 27|Возлюбленные|Lovers
+99|Мальтийская карта|Maltese Map
 mebel
 98|Фасады кухни «Пейзаж с голубями»|Kitchen cabinet fronts ‘Landscape with Doves’
 89 45 42|Фасады с цветочным медальоном|Furniture fronts with a floral medallion

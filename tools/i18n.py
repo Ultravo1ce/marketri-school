@@ -104,8 +104,8 @@ def build():
             data = walk_json(json.loads(sc.string), T)
             sc.string = json.dumps(data, ensure_ascii=False)
         # пути к общим файлам
-        for tag in soup.find_all(["link", "script", "img", "source", "a"]):
-            for a in ("href", "src", "srcset"):
+        for tag in soup.find_all(["link", "script", "img", "source", "a", "video"]):
+            for a in ("href", "src", "srcset", "poster"):
                 v = tag.get(a)
                 if not v or v.startswith(("http", "#", "mailto:", "tel:", "data:")):
                     continue

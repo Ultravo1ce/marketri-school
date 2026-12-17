@@ -512,3 +512,23 @@ img.swatch { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover
 :is(.section-copy, .master-text, .prose) p:not(.lead),
 #master ~ .quote p { text-indent: 1.25em; }
 .section-copy--history { margin-bottom: 1em; }
+
+.course-video { position: relative; margin-top: 32px; }
+.course-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--ink); }
+.course-video-play:not([hidden]) {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(38 33 28 / 86%);
+  color: var(--bg);
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+.course-video-play:focus-visible { outline: 2px solid var(--bg); outline-offset: 3px; }

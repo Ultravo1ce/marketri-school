@@ -1,5 +1,15 @@
 // Меню, cookie, позиция прокрутки, «Назад», «Наверх», фильтр галереи
 (function () {
+  const video = document.querySelector('.course-video video');
+  const play = document.querySelector('.course-video-play');
+  if (video && play) {
+    play.hidden = false;
+    video.addEventListener('play', () => { play.hidden = true; }, {once: true});
+    play.addEventListener('click', () => {
+      video.play().then(() => video.focus()).catch(() => {});
+    });
+  }
+
   // ---------- Меню на телефоне ----------
   var btn = document.querySelector('.menu-btn');
   var nav = document.getElementById('nav');

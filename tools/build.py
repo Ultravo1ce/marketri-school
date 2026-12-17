@@ -58,7 +58,7 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
     nav = "".join(
         f'<li><a href="{u}"{" aria-current=\"page\"" if u == file else ""}>{n}</a></li>' for u, n in NAV)
     robots = '<meta name="robots" content="noindex, follow">' if (noindex or PREVIEW) else '<meta name="robots" content="index, follow">'
-    css_version = {"index.html": "course-hero-photo", "master.html": "master-type",
+    css_version = {"index.html": "course-media", "master.html": "master-type",
                    "chto-takoe-marketri.html": "soft-meander", "obuchenie.html": "stage-text-colors",
                    "porody-shpona-dlya-marketri.html": "wide-palette"}.get(file, "site-typography")
     html = f'''<!doctype html>
@@ -125,7 +125,7 @@ def page(file, title, desc, body, schema=(), og_type="website", noindex=False):
   <button type="button">Понятно</button>
 </div>
 <button class="to-top" type="button" aria-label="Наверх" hidden><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path d="M3 10l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
-<script src="assets/js/main.js{'?v=works' if file in ('index.html', 'galereya.html') else ''}" defer></script>
+<script src="assets/js/main.js{'?v=course-media' if file == 'index.html' else '?v=works' if file == 'galereya.html' else ''}" defer></script>
 </body>
 </html>
 '''
@@ -336,6 +336,12 @@ home = f'''
     <ol class="stages stages--four">
 {"".join(stage_card(sid, title, summary) for sid, title, summary, _, _ in STAGES)}    </ol>
     <a class="text-link" href="obuchenie.html">Подробнее о курсе</a>
+    <div class="course-video">
+      <video controls playsinline preload="none" width="1280" height="720" poster="assets/video/marketri.jpg">
+        <source src="assets/video/marketri.mp4" type="video/mp4">
+      </video>
+      <button class="course-video-play" type="button" aria-label="Воспроизвести видео о курсе маркетри" hidden><span aria-hidden="true">▶</span></button>
+    </div>
   </div>
 </section>
 

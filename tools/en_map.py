@@ -596,4 +596,5 @@ EN['Читать подробнее о мастере'] = 'Read more about the m
 
 EN.update({
     'Две ученицы школы работают со шпоном в мастерской': 'Two students working with veneer in the marquetry studio',
+    'Воспроизвести видео о курсе маркетри': 'Play the marquetry course video',
 })

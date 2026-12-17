@@ -598,3 +598,8 @@ EN.update({
     'Две ученицы школы работают со шпоном в мастерской': 'Two students working with veneer in the marquetry studio',
     'Воспроизвести видео о курсе маркетри': 'Play the marquetry course video',
 })
+
+EN.update({
+    "Материалы выдаём на весь курс. К первому занятию покупать ничего не нужно: будем работать фанерным ножом, который есть в мастерской. Если у вас есть резак для маркетри, приносите его. Резак можно приобрести и в мастерской. После первого занятия я дам список того, что понадобится для обучения.": "Materials are provided throughout the course. You don’t need to buy anything for the first class: we’ll use a veneer knife provided by the studio. If you have a marquetry cutter, feel free to bring it. You can also buy one at the studio. After the first class, I’ll give you a list of what you’ll need for the course.",
+    "При интарсии детали из массива дерева врезают в основу из массива. Маркетри — это деревянная мозаика: рисунок собирают из шпона и приклеивают к основе под прессом.": "In intarsia, solid wood pieces are set into a solid wood base. Marquetry is a wood mosaic made by assembling a design from veneer and gluing it to a backing under pressure.",
+})

@@ -94,7 +94,7 @@ p { margin: 0 0 1em; max-width: 66ch; }
 
 /* ---------- Первый экран ---------- */
 .hero { padding: clamp(40px, 7vw, 96px) 0; }
-.hero .wrap { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 4vw, 56px); align-items: center; }
+.hero .wrap { display: grid; grid-template-columns: 6fr 5fr; gap: clamp(32px, 6vw, 96px); align-items: center; }
 .hero h1 { margin-bottom: .4em; }
 .hero .inlay { animation: appear 1s ease-out both; }
 .hero .inlay img { height: auto; }
@@ -108,7 +108,7 @@ p { margin: 0 0 1em; max-width: 66ch; }
 .text-link { color: var(--ink); font-weight: 500; }
 @media (max-width: 880px) {
   .hero .wrap { grid-template-columns: 1fr; }
-  .hero .inlay { max-width: 600px; }
+  .hero .inlay { max-width: 520px; }
 }
 
 /* ---------- Разделы ---------- */
